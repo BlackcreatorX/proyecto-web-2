@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOTY Awards - Últimos 10 Ganadores</title>
+
+  
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <button class="btn btn-dark toggle-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral" aria-controls="menuLateral">
+        ☰ Menú
+    </button>
+
+    <!-- Menú lateral (Offcanvas de Bootstrap) -->
+    <div class="offcanvas offcanvas-start bg-dark text-white" tabindex="-1" id="menuLateral" aria-labelledby="menuLateralLabel">
+        <div class="offcanvas-header">
+<br><br><br>
+
+        <h5 class="offcanvas-title" id="menuLateralLabel">Menú GOTY</h5>
+
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="nav flex-column">
+                <li class="nav-item"><a href="#" class="nav-link text-white">Inicio</a></li>
+                <li class="nav-item"><a href="#historia" class="nav-link text-white">Historia del GOTY</a></li>
+                <li class="nav-item"><a href="#lista" class="nav-link text-white">Ganadores</a></li>
+                <li class="nav-item"><a href="#contacto" class="nav-link text-white">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Contenido principal -->
+    <div class="container-fluid mt-3 content">
+        <header class="text-center py-4">
+            <h1>The Game Awards: Últimos 10 Ganadores del GOTY</h1>
+            <p>Celebrando lo mejor del gaming moderno</p>
+        </header>
+
+        <main>
+            <section id="historia" class="mb-4">
+                <h2>Historia Reciente del GOTY</h2>
+                <p>El término GOTY (Game of the Year) se refiere al reconocimiento que se le otorga al mejor videojuego de cada año. Antes de existir una premiación oficial, este título era entregado por revistas y medios especializados como Electronic Gaming Monthly, GamePro o Edge, que desde los años 80 destacaban a los juegos más influyentes, entre ellos The Legend of Zelda (1986), Super Mario Bros. 3 (1988) y Doom (1993). Durante la década de los 2000 surgieron los Spike Video Game Awards (VGA), organizados por el canal Spike TV entre 2003 y 2013, siendo los primeros premios televisados y de gran alcance internacional. Estos eventos marcaron el inicio de un formato de premiación masiva para la industria, con Geoff Keighley como productor principal. En 2014, tras la cancelación de los VGA, Keighley fundó The Game Awards, una ceremonia independiente que se consolidó rápidamente como la referencia mundial para celebrar los logros en los videojuegos. Desde entonces, títulos como The Witcher 3: Wild Hunt (2015), The Legend of Zelda: Breath of the Wild (2017), God of War (2018), Sekiro: Shadows Die Twice (2019), The Last of Us Part II (2020) y Baldur’s Gate 3 (2023) han sido galardonados como GOTY, representando la evolución técnica, narrativa y cultural del medio.</p>
+            </section>
+
+            <section id="lista" class="row g-4">
+                <!-- Cada ganador en una card -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://miro.medium.com/v2/resize:fit:1200/1*nB_h7PMU4XzYhNa-fobyLw.jpeg" class="card-img-top" alt="Dragon Age: Inquisition">
+                        <div class="card-body">
+                            <h5 class="card-title">2014 - Dragon Age: Inquisition</h5>
+                            <p class="card-text">Una épica fantasía de BioWare con decisiones profundas y un mundo vasto lleno de política y magia.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg" class="card-img-top" alt="The Witcher 3: Wild Hunt">
+                        <div class="card-body">
+                            <h5 class="card-title">2015 - The Witcher 3: Wild Hunt</h5>
+                            <p class="card-text">El viaje legendario de Geralt de Rivia redefinió los RPG de mundo abierto con su historia y ambientación.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/2357570/header.jpg" class="card-img-top" alt="Overwatch">
+                        <div class="card-body">
+                            <h5 class="card-title">2016 - Overwatch</h5>
+                            <p class="card-text">Blizzard introdujo un shooter por equipos lleno de carisma, estrategia y personajes inolvidables.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_auto/c_fill,w_1200/ncom/es_LA/games/switch/t/the-legend-of-zelda-breath-of-the-wild-switch/hero" class="card-img-top" alt="Zelda BOTW">
+                        <div class="card-body">
+                            <h5 class="card-title">2017 - The Legend of Zelda: Breath of the Wild</h5>
+                            <p class="card-text">Una revolución en los mundos abiertos, ofreciendo libertad total y una aventura mágica.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1593500/header.jpg" class="card-img-top" alt="God of War">
+                        <div class="card-body">
+                            <h5 class="card-title">2018 - God of War</h5>
+                            <p class="card-text">Kratos renace en una historia emocional y brutal ambientada en la mitología nórdica.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/814380/header.jpg" class="card-img-top" alt="Sekiro">
+                        <div class="card-body">
+                            <h5 class="card-title">2019 - Sekiro: Shadows Die Twice</h5>
+                            <p class="card-text">Una obra maestra de acción y precisión que llevó la dificultad y el diseño de niveles a otro nivel.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://easycdn.es/1/imagenes/the-last-of-us-part-ii-ps4_335208.jpg" class="card-img-top" alt="The Last of Us Part II">
+                        <div class="card-body">
+                            <h5 class="card-title">2020 - The Last of Us Part II</h5>
+                            <p class="card-text">Una historia intensa de venganza y redención que dividió opiniones, pero conquistó premios.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1426210/header.jpg" class="card-img-top" alt="It Takes Two">
+                        <div class="card-body">
+                            <h5 class="card-title">2021 - It Takes Two</h5>
+                            <p class="card-text">Un cooperativo brillante y creativo que celebra el trabajo en equipo y la imaginación.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg" class="card-img-top" alt="Elden Ring">
+                        <div class="card-body">
+                            <h5 class="card-title">2022 - Elden Ring</h5>
+                            <p class="card-text">FromSoftware perfecciona la fórmula souls en un vasto mundo abierto lleno de secretos y majestuosidad.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg" class="card-img-top" alt="Baldur's Gate 3">
+                        <div class="card-body">
+                            <h5 class="card-title">2023 - Baldur’s Gate 3</h5>
+                            <p class="card-text">Un RPG colosal que resucita el espíritu clásico de D&D con una narrativa profunda e interactiva.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer id="contacto" class="text-center py-4 mt-5">
+            <p>© 2025 GOTY Awards | Creado por Carlos Valladares</p>
+        </footer>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
