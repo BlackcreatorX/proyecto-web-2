@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+	
 
     <button class="btn btn-dark toggle-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral" aria-controls="menuLateral">
         ☰ Menú
@@ -30,6 +31,20 @@
                 <li class="nav-item"><a href="#historia" class="nav-link text-white">Historia del GOTY</a></li>
                 <li class="nav-item"><a href="#lista" class="nav-link text-white">Ganadores</a></li>
                 <li class="nav-item"><a href="#contacto" class="nav-link text-white">Contacto</a></li>
+				<li class="nav-item">
+  <a href="#" class="nav-link text-danger" id="logoutBtn"> Cerrar sesión</a>
+</li>
+
+<script>
+  const logoutBtn = document.getElementById("logoutBtn");
+  if (logoutBtn) {
+    logoutBtn.addEventListener("click", () => {
+      localStorage.removeItem("loggedIn");
+      window.location.href = "login.html";
+    });
+  }
+</script>
+
             </ul>
         </div>
     </div>
@@ -158,5 +173,12 @@
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+	<script>
+  // Si el usuario no ha iniciado sesión, redirigir al login
+  if (localStorage.getItem("loggedIn") !== "true") {
+    window.location.href = "login.html";
+  }
+</script>
+
 </body>
 </html>
